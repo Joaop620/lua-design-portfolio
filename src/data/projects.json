@@ -1,0 +1,59 @@
+{
+  "projects": [
+    {
+      "title": "Design Gr\u00e1fico \u2014 Deus, Eu e o cachorro Tot\u00f3",
+      "tags": [
+        "Social Media",
+        "Banner",
+        "Camiseta"
+      ],
+      "href": "https://www.behance.net/gallery/228666705/Design-Grafico-Deus-Eu-e-o-cachorro-Toto",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/05babb228666705.6856f4c4b9b63.png",
+      "desc": "Materiais visuais para document\u00e1rio cultural (Lei Paulo Gustavo)."
+    },
+    {
+      "title": "Social Media \u2014 Consultor Imobili\u00e1rio",
+      "tags": [
+        "Social",
+        "Identidade",
+        "Posts"
+      ],
+      "href": "https://www.behance.net/gallery/198776469/Social-Media-Consultor-Imobiliario",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/defb3a198776469.664661fe5be14.png",
+      "desc": "Cria\u00e7\u00e3o de artes e refor\u00e7o de identidade para performance nas redes."
+    },
+    {
+      "title": "Social Media \u2014 Loja de roupas",
+      "tags": [
+        "Social",
+        "Moda",
+        "Posts"
+      ],
+      "href": "https://www.behance.net/gallery/198595029/Social-Media-Loja-de-roupas",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/139e8a198595029.6643c63b843f1.png",
+      "desc": "Pacote criativo para posicionamento de marca e divulga\u00e7\u00e3o de produtos."
+    },
+    {
+      "title": "Identidade Visual \u2014 Lua Design",
+      "tags": [
+        "Branding",
+        "Logo",
+        "Guidelines"
+      ],
+      "href": "https://www.behance.net/gallery/188786339/Identidade-Visual-Lua-Design",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d5c1d4188786339.65a130c530602.jpg",
+      "desc": "A marca autoral da Lua: alegre, moderna e elegante."
+    },
+    {
+      "title": "Social Media \u2014 Programador",
+      "tags": [
+        "Social",
+        "Tech",
+        "Posts"
+      ],
+      "href": "https://www.behance.net/gallery/193166227/Social-Media-Programador",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/bb394f193166227.65e759d04fed9.png",
+      "desc": "S\u00e9rie de pe\u00e7as para presen\u00e7a digital de programador."
+    }
+  ]
+}
