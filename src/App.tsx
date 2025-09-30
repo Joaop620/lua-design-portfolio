@@ -140,10 +140,17 @@ function Navbar({ theme, onToggleTheme }: { theme: "dark" | "light"; onToggleThe
       <Section className="flex items-center justify-between py-3">
         <div className="flex items-center gap-3">
           <div className="relative">
-            <motion.div className="h-9 w-9 rounded-2xl shadow-[0_0_40px_-10px_rgba(212,20,90,0.8)]" style={{ background: BASE_PALETTE.primary }} initial={{ rotate: -10, scale: 0.9 }} animate={{ rotate: 0, scale: 1 }} transition={{ type: "spring", stiffness: 120, damping: 10 }} />
-            <Palette className="absolute -bottom-1 -right-1 h-4 w-4" />
-            <Star className="absolute -top-2 -left-2 h-4 w-4" />
-          </div>
+  <motion.div
+    className="h-9 w-9 rounded-2xl shadow-[0_0_40px_-10px_rgba(212,20,90,0.8)] flex items-center justify-center"
+    style={{ background: BASE_PALETTE.primary }}
+    initial={{ rotate: -10, scale: 0.9 }}
+    animate={{ rotate: 0, scale: 1 }}
+    transition={{ type: "spring", stiffness: 120, damping: 10 }}
+  >
+    <Moon className="h-5 w-5 text-white" />
+  </motion.div>
+</div>
+
           <div>
             <div className="text-xs uppercase tracking-[0.3em] opacity-80">Estúdio</div>
             <Link to="/" className="text-lg font-semibold">Lua Design</Link>
@@ -359,8 +366,18 @@ function ProjectDetail({ theme, themeVars }: { theme: "dark" | "light"; themeVar
       <Section className="pt-16 pb-10">
         <button onClick={() => navigate(-1)} className="text-sm opacity-80 hover:opacity-100">← Voltar</button>
         <h1 className="mt-3 text-4xl md:text-5xl font-extrabold tracking-tight">
-          <span className="inline-block bg-clip-text text-transparent" style={{ background: `linear-gradient(90deg, ${BASE_PALETTE.primary}, #fff)` }}> {project.title}</span>
-        </h1>
+  <span
+    className="inline-block bg-clip-text text-transparent"
+    style={{
+      backgroundImage: `linear-gradient(90deg, ${BASE_PALETTE.primary}, ${BASE_PALETTE.light})`,
+      WebkitBackgroundClip: "text",
+      WebkitTextFillColor: "transparent"
+    }}
+  >
+    {project.title}
+  </span>
+</h1>
+
         <div className="mt-3 flex flex-wrap gap-2">{project.tags.map((t) => (<span key={t} className="rounded-full border border-white/15 bg-white/10 px-2 py-0.5 text-sm">{t}</span>))}</div>
       </Section>
       <Section className="pb-16">
